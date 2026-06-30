@@ -1,0 +1,13 @@
+{
+  "name": "Jiya Mehta",
+  "email": "jiya0704.be23@chitkara.edu.in",
+  "phone": "9518115112",
+  "headline": "Full Stack Developer",
+  "skills": ["react", "node", "js"],
+
+  "location": {
+    "city": "Chandigarh",
+    "region": "Punjab",
+    "country": "India"
+  }
+}
